@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+header{
+    background-color: rgb(152, 70, 228);
+}
+header li {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    height: 100px;
+    line-height: 3.5;
+    
+}
+.loguinha {
+    display: flex;
+    text-align: center;
+    justify-items: center;
+    background-color: rgb(152, 70, 228);
+    border-radius: 50px;
+}
+header ul {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    height: 100px;
+
+}
+footer {
+    background-color: rgb(240, 240, 240);
+    height: 17vh;
+   
+    width: 100%;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.grid {
+    background-color: rgb(50, 50, 50);
+    width: 50%;
+    height: 70%;
+    justify-self: center;
+    align-self: center;
+    color: white;
+}
+main img {
+    width: 100%;
+}
+.linq {
+    color: black;
+    text-decoration: none;
+}
